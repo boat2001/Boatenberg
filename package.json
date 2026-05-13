@@ -1,0 +1,11 @@
+{
+  "name": "about-me-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "icons": "node scripts/gen-favicon.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5"
+  }
+}
